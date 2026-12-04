@@ -1,0 +1,9 @@
+{
+  "name": "clipbd",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Short video social app (no external dependencies)",
+  "main": "server/index.js",
+  "scripts": { "start": "node server/index.js" },
+  "engines": { "node": ">=24" }
+}
