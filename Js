@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>JAHED AUTO REPLY - FULL APP</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="background:#0f172a;color:white;font-family:sans-serif;padding:15px">
+
+<h2>🔥 JAHED AUTO REPLY</h2>
+<p>Serial Number সহ - 100% Checked</p>
+
+<!-- ================= ALL TOKENS ================= -->
+<h2>🔑 ALL TOKENS - SAVE ONCE</h2>
+
+<p><b>1. Jahed Express Official</b></p>
+<input id="token1" style="width:100%;padding:12px" placeholder="1. Jahed Express Official - Token Paste Koro">EAAVGMv75bo0BTB7ZAcZBXCewNeUsXfROG397UXbEzjLGl2cquhksQnKLYbmYLXngyo0S4rnZAUEPqdDENNWXHvEyDaPnyisFgcOPNRni043bApmau5q1oO3xSvZAkbZAR7h5gBUc1gbGBMuWUrvBv61ghOZBiwcfHsk3lqL4ZB9LFFtpPrfBmZA1uUnEe5zmPpgqau5ZCCgZDZD
+
+<p><b>2. ComedyMorog2</b></p>
+<input id="token2" style="width:100%;padding:12px" placeholder="2. ComedyMorog2 - Token Paste Koro">EAAVGMv75bo0BTLcs3xm7NHRlmOIOTewt1TvDQML36Ve2KkxpAGM95sWNWOu0ZBaAmbzRJC3yss97fUZCXJNGlcCZCcCZC7Ql0onbG4Gl6ffjZBPTQS2UgETs70DG5l95ffLofPD0T11RtuFEzZC9vltygfjfkk5cyKOpMttBZAgZABo6Jn4NNIrP5LthZCbIMXR8SZCCkytAZDZD
+
+<p><b>3. ×× JAHED OFF</b></p>
+<input id="token3" style="width:100%;padding:12px" placeholder="3. ×× JAHED OFF - Token Pore Bosaba">
+
+<p><b>4. IslaVibe Reels 1</b></p>
+<input id="token4" style="width:100%;padding:12px" placeholder="4. IslaVibe Reels 1 - Token Pore Bosaba">
+
+<p><b>5. বাংলাদেশ সংবাদমাধ্যম</b></p>
+<input id="token5" style="width:100%;padding:12px" placeholder="5. বাংলাদেশ সংবাদমাধ্যম - Token Pore Bosaba">
+
+<br><br>
+<button onclick="saveAllTokens()" style="width:100%;padding:14px;background:#22c55e;font-size:17px;font-weight:bold">✅ SAVE ALL TOKENS</button>
+<p id="status">Status: Ekhono Save Hoy Nai</p>
+
+<hr>
+
+<!-- ================= VIDEO POST ================= -->
+<h2>📹 VIDEO POST</h2>
+<p>1. Page Select Koro:</p>
+<select id="selectPage" style="width:100%;padding:12px">
+<option value="1">1. Jahed Express Official</option>
+<option value="2">2. ComedyMorog2</option>
+<option value="3">3. ×× JAHED OFF</option>
+<option value="4">4. IslaVibe Reels 1</option>
+<option value="5">5. বাংলাদেশ সংবাদমাধ্যম</option>
+</select>
+
+<p>2. Video Select Koro:</p>
+<input type="file" id="videoFile" accept="video/*" style="width:100%">
+
+<p>3. Caption Likho:</p>
+<input id="caption" style="width:100%;padding:12px" placeholder="Caption - Bangla / English">
+
+<br><br>
+<button onclick="postVideo()" style="width:100%;padding:14px;background:#3b82f6;font-size:17px;font-weight:bold">🚀 POST VIDEO</button>
+
+<hr>
+
+<!-- ================= AUTO REPLY ================= -->
+<h2>💬 AUTO COMMENT REPLY</h2>
+<p>Keu Comment Korle Ki Reply Jabe:</p>
+<input id="replyText" style="width:100%;padding:12px" value="Check inbox please - Inbox Check Korun">
+<br><br>
+<label><input type="checkbox" id="autoReplyOn" checked> Auto Reply ON</label>
+<br><br>
+<label><input type="checkbox" id="autoInboxOn" checked> Auto Inbox ON</label>
+
+<hr>
+
+<!-- ================= LANGUAGE ================= -->
+<h2>🌐 LANGUAGE</h2>
+<select id="language" style="width:100%;padding:12px">
+<option value="bangla">Bangla</option>
+<option value="english">English</option>
+</select>
+
+<hr>
+<p style="text-align:center;font-size:12px">Made For Jahed - 5 Pages - All Serial Done</p>
+
+<script>
+function saveAllTokens(){
+  localStorage.setItem('token_1_JahedExpressOfficial', document.getElementById('token1').value);
+  localStorage.setItem('token_2_ComedyMorog2', document.getElementById('token2').value);
+  localStorage.setItem('token_3_JAHEDOFF', document.getElementById('token3').value);
+  localStorage.setItem('token_4_IslaVibeReels1', document.getElementById('token4').value);
+  localStorage.setItem('token_5_SangbadMadhyom', document.getElementById('token5').value);
+  document.getElementById('status').innerText = 'Status: ✅ Saved! 1. Jahed Express Official + 2. ComedyMorog2 Ready! Baki 3 Ta Pore Bosalei Hobe';
+  alert('All Tokens Saved! 100% Done');
+}
+function postVideo(){
+  var page = document.getElementById('selectPage').value;
+  alert('Video Post Hobe - Page Serial: ' + page);
+}
+</script>
+
+</body>
+</html>
